@@ -9,9 +9,9 @@
       "period": "2026",
       "date": "2026-04-01",
       "section": "Publications",
-      "summary": "C. Feng, C. Garry. Submitted to Stochastic Processes and their Applications; arXiv:2608.23203. Existence, uniqueness and stability under jump-extended monotonicity, with coefficients depending on the joint law of (X,Y,Z,U).",
+      "summary": "C. Feng, C. Garry. Preprint, arXiv:2608.23203. Submitted to Stochastic Processes and their Applications. Establishes existence, uniqueness and stability on arbitrary finite horizons under Lipschitz and monotonicity assumptions, allowing infinite jump activity and dependence on the joint law of…",
       "head": "### Well-posedness of fully coupled McKean–Vlasov FBSDEs with jumps under full-tuple law dependence\n\n*2026*",
-      "body": "- *C. Feng, C. Garry.* Submitted to *Stochastic Processes and their Applications*; arXiv:2608.23203. Existence, uniqueness and stability under jump-extended monotonicity, with coefficients depending on the joint law of (X,Y,Z,U).",
+      "body": "- *C. Feng, C. Garry.* Preprint, arXiv:2608.23203. Submitted to *Stochastic Processes and their Applications*. Establishes existence, uniqueness and stability on arbitrary finite horizons under Lipschitz and monotonicity assumptions, allowing infinite jump activity and dependence on the joint law of (X,Y,Z,U).",
       "cover": "",
       "links": [
         {
@@ -23,26 +23,31 @@
     {
       "id": "publication-mvfbsde-aposteriori-2026",
       "path": "entries/publication-mvfbsde-aposteriori-2026.md",
-      "title": "A posteriori error certification for McKean–Vlasov FBSDEs with jumps",
+      "title": "A posteriori error estimates for fully coupled McKean–Vlasov FBSDEs with jumps",
       "period": "2026",
       "date": "2026-03-01",
       "section": "Publications",
-      "summary": "C. Feng, C. Garry. A two-sided, computable, reference-free residual estimator that brackets the true discrete L² error from solver output alone; recovers Reisinger–Stockinger–Zhang (2024) in the no-jump limit.",
-      "head": "### A posteriori error certification for McKean–Vlasov FBSDEs with jumps\n\n*2026*",
-      "body": "- *C. Feng, C. Garry.* A two-sided, computable, reference-free residual estimator that brackets the true discrete L² error from solver output alone; recovers Reisinger–Stockinger–Zhang (2024) in the no-jump limit.",
+      "summary": "C. Feng, C. Garry. Preprint, arXiv:2611.17087. Proves two-sided bounds for the discrete approximation error in terms of computable residuals and extends the estimates to continuous time up to a discretisation remainder.",
+      "head": "### A posteriori error estimates for fully coupled McKean–Vlasov FBSDEs with jumps\n\n*2026*",
+      "body": "- *C. Feng, C. Garry.* Preprint, arXiv:2611.17087. Proves two-sided bounds for the discrete approximation error in terms of computable residuals and extends the estimates to continuous time up to a discretisation remainder.",
       "cover": "",
-      "links": []
+      "links": [
+        {
+          "label": "arXiv:2611.17087",
+          "url": "https://arxiv.org/abs/2611.17087"
+        }
+      ]
     },
     {
       "id": "publication-martingale-completion-2026",
       "path": "entries/publication-martingale-completion-2026.md",
-      "title": "Martingale Completion for Time-Discrete Stochastic Solvers",
+      "title": "Training Bias from Omitted Martingale Increments in BSDEs with Jumps",
       "period": "2026",
       "date": "2026-02-01",
       "section": "Publications",
-      "summary": "C. Feng, C. Garry. Manuscript. Omitting the orthogonal Kunita–Watanabe martingale leaves a fixed-grid error floor that training cannot remove; predictable low-rank completion heads remove it (96.9% median reduction).",
-      "head": "### Martingale Completion for Time-Discrete Stochastic Solvers\n\n*2026*",
-      "body": "- *C. Feng, C. Garry.* Manuscript. Omitting the orthogonal Kunita–Watanabe martingale leaves a fixed-grid error floor that training cannot remove; predictable low-rank completion heads remove it (96.9% median reduction).",
+      "summary": "C. Feng, C. Garry. Manuscript in preparation. Shows in a jump model that omitting an orthogonal martingale increment can bias the solution preferred by a one-step residual loss. A second-order correction substantially reduces this bias.",
+      "head": "### Training Bias from Omitted Martingale Increments in BSDEs with Jumps\n\n*2026*",
+      "body": "- *C. Feng, C. Garry.* Manuscript in preparation. Shows in a jump model that omitting an orthogonal martingale increment can bias the solution preferred by a one-step residual loss. A second-order correction substantially reduces this bias.",
       "cover": "",
       "links": []
     },
@@ -53,8 +58,8 @@
       "period": "Sep 2025 – Sep 2026",
       "date": "2025-09-01",
       "section": "Education",
-      "summary": "Taught-module average 84.75%, including 95% in GPU programming and 94% in machine learning and statistics. Dissertation mark pending.",
-      "head": "### MSc Scientific Computing & Data Analysis (AI for Engineering) — Durham University\n\n*Sep 2025 – Sep 2026*\n\nTaught-module average **84.75%**, including **95%** in GPU programming and **94%** in machine learning and statistics. Dissertation mark pending.",
+      "summary": "Distinction, 87% overall; dissertation 90%, awarded the MISCADA Project Prize. Taught modules include 95% in GPU programming and 94% in machine learning and statistics.",
+      "head": "### MSc Scientific Computing & Data Analysis (AI for Engineering) — Durham University\n\n*Sep 2025 – Sep 2026*\n\n**Distinction**, **87%** overall; dissertation **90%**, awarded the **MISCADA Project Prize**. Taught modules include **95%** in GPU programming and **94%** in machine learning and statistics.",
       "body": "**Research**\n\nDissertation: *McKean–Vlasov Forward–Backward Stochastic Differential Equations with Jumps*, supervised by Prof. C. Feng. The work covers well-posedness, a posteriori error estimation and martingale completion.\n\n**Selected results**\n\nCohort-highest mark on both MATH52115 summatives: Regression **92** (cohort mean 85) and Classification **87** (cohort mean 69).\n\n**Technical focus**\n\nMachine learning and Bayesian statistics, convex optimisation, numerical methods, high-performance computing and GPU programming, applied to engineering problems.",
       "cover": "assets/durham_university_logo.jpeg",
       "links": [
@@ -195,9 +200,9 @@
       "period": "",
       "date": "",
       "section": "Skills",
-      "summary": "Mathematics: stochastic analysis & BSDEs; probability & statistics; numerical analysis; optimisation; measure-theoretic probability. Computing: Python (NumPy/PyTorch/CUDA), C/C++; HPC & GPU; reproducible scientific software; Linux, Git, CI. Awards: Weldon le Huray Fencing Scholarship…",
+      "summary": "Mathematics: stochastic analysis & BSDEs; measure-theoretic probability; statistics; numerical analysis; optimisation. Computing: Python (NumPy/PyTorch/CUDA), C/C++; HPC & GPU; reproducible scientific software; Linux, Git, CI. Awards: Weldon le Huray Fencing Scholarship; President's Award (Gold)…",
       "head": "### General Skills",
-      "body": "**Mathematics:** stochastic analysis & BSDEs; probability & statistics; numerical analysis; optimisation; measure-theoretic probability.\n\n**Computing:** Python (NumPy/PyTorch/CUDA), C/C++; HPC & GPU; reproducible scientific software; Linux, Git, CI.\n\n**Awards:** Weldon le Huray Fencing Scholarship; President's Award (Gold) — SA Duke of Edinburgh.\n\n**Interests:** Jane Street puzzles.",
+      "body": "**Mathematics:** stochastic analysis & BSDEs; measure-theoretic probability; statistics; numerical analysis; optimisation.\n\n**Computing:** Python (NumPy/PyTorch/CUDA), C/C++; HPC & GPU; reproducible scientific software; Linux, Git, CI.\n\n**Awards:** Weldon le Huray Fencing Scholarship; President's Award (Gold) — SA Duke of Edinburgh.\n\n**Interests:** Jane Street puzzles.",
       "cover": "",
       "links": []
     }
