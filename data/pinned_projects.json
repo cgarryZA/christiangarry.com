@@ -21,6 +21,34 @@
     ]
   },
   {
+    "title": "LevyStochCalc",
+    "category": "Formal verification",
+    "subtitle": "Stochastic calculus in Lean 4",
+    "description": "I formalised Brownian and compensated-Poisson integration in Lean. Hongru Zhao’s proof of a dimension-free KLS bound uses the library’s Itô formula for unbounded coefficients. MathFin cites the library in four results on compensated Poisson integration.",
+    "tags": [
+      "Stochastic calculus",
+      "Lean 4"
+    ],
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/cgarryZA/LevyStochCalc"
+      },
+      {
+        "label": "Use in the KLS proof",
+        "url": "https://github.com/HongruZhao/KLS15/blob/a83ea1f7d04dbddd881b853b43f5b6a18258b059/lean_14/KLS/DiffusionUnboundedIto.lean#L85"
+      },
+      {
+        "label": "MathFin references",
+        "url": "https://formal-applied-math.github.io/formal-mathfin/references.html"
+      },
+      {
+        "label": "Cite this software",
+        "url": "https://github.com/cgarryZA/LevyStochCalc#cite-this-software"
+      }
+    ]
+  },
+  {
     "title": "MachineChecked",
     "category": "Formal verification",
     "subtitle": "Connecting mathematical papers with Lean proofs",
