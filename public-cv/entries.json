@@ -145,6 +145,32 @@
       "links": []
     },
     {
+      "id": "software-levystochcalc-2026",
+      "path": "entries/software-levystochcalc-2026.md",
+      "title": "LevyStochCalc — stochastic calculus in Lean 4",
+      "period": "2026",
+      "date": "2026-09-08",
+      "section": "Research",
+      "summary": "Developed a Lean library for Brownian and compensated-Poisson integration. Hongru Zhao's KLS formalisation uses its Itô formula for unbounded coefficients. MathFin cites it in four results on compensated Poisson integration.",
+      "head": "### LevyStochCalc — stochastic calculus in Lean 4\n\n*2026*",
+      "body": "- Developed a Lean library for Brownian and compensated-Poisson integration. Hongru Zhao's KLS formalisation uses its Itô formula for unbounded coefficients. MathFin cites it in four results on compensated Poisson integration.",
+      "cover": "",
+      "links": [
+        {
+          "label": "LevyStochCalc on GitHub",
+          "url": "https://github.com/cgarryZA/LevyStochCalc"
+        },
+        {
+          "label": "Use in the KLS proof",
+          "url": "https://github.com/HongruZhao/KLS15/blob/a83ea1f7d04dbddd881b853b43f5b6a18258b059/lean_14/KLS/DiffusionUnboundedIto.lean#L85"
+        },
+        {
+          "label": "MathFin references",
+          "url": "https://formal-applied-math.github.io/formal-mathfin/references.html"
+        }
+      ]
+    },
+    {
       "id": "software-mvfbsdej-2026",
       "path": "entries/software-mvfbsdej-2026.md",
       "title": "mvfbsdej — reproducible library for certified FBSDE solvers",
