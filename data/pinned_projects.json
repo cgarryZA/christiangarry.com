@@ -36,6 +36,10 @@
         "url": "https://arxiv.org/abs/2611.17087"
       },
       {
+        "label": "Lean formalisation",
+        "url": "https://github.com/cgarryZA/mvfbsdej-aposteriori-lean"
+      },
+      {
         "label": "Code and data",
         "url": "https://github.com/cgarryZA/mvfbsdej-aposteriori"
       }
