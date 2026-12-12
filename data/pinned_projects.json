@@ -21,6 +21,27 @@
     ]
   },
   {
+    "title": "A posteriori error estimates for MV-FBSDEs with jumps",
+    "category": "Numerical analysis",
+    "subtitle": "Research with Chunrong Feng · arXiv preprint",
+    "description": "A computable estimator that bounds the error of any numerical approximation of fully coupled McKean–Vlasov forward–backward SDEs with jumps, from above and below. It covers full-tuple law dependence and infinite jump activity, and tracks the error during neural-network training and Picard iteration.",
+    "tags": [
+      "A posteriori estimates",
+      "Infinite jump activity",
+      "Deep BSDE solvers"
+    ],
+    "links": [
+      {
+        "label": "Read paper",
+        "url": "https://arxiv.org/abs/2611.17087"
+      },
+      {
+        "label": "Code and data",
+        "url": "https://github.com/cgarryZA/mvfbsdej-aposteriori"
+      }
+    ]
+  },
+  {
     "title": "LevyStochCalc",
     "category": "Formal verification",
     "subtitle": "Stochastic calculus in Lean 4",

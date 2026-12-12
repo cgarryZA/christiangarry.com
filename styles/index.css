@@ -201,6 +201,7 @@ html[data-theme="dark"] .action-link img { filter: brightness(0) invert(1); }
 .featured-title { font-family: "Spectral", serif; font-size: 1.55rem; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 6px; }
 .featured-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .featured-subtitle { font-size: 0.82rem; color: var(--muted); margin: 0 0 18px; }
+.paper-stats { margin: -10px 0 18px; font-size: 0.78rem; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
 .featured-body { font-size: 0.92rem; line-height: 1.65; margin: 0 0 20px; }
 .project-tags { display: flex; flex-wrap: wrap; list-style: none; gap: 6px; padding: 0; margin: auto 0 22px; }
 .project-tags li { border: 1px solid var(--card-border); border-radius: 6px; padding: 3px 8px; font-size: 0.7rem; color: var(--muted); }

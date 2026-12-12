@@ -2,6 +2,9 @@ import { loadPublicCv, entryHref, safeCoverUrl } from "./cv-data.js?v=20261022b"
 
 const GITHUB_USERNAME = "cgarryZA";
 const EXCLUDED_REPOS = new Set(["cv", "cgarryza", "christiangarry.com", "keyboard"]);
+// Read and citation counts for paper cards, published by my own server.
+const PAPER_STATS_URL = "https://public.christiangarry.com/public/papers";
+const ARXIV_ABS = /^https:\/\/arxiv\.org\/abs\/(\d{4}\.\d{4,5})/;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -27,6 +30,8 @@ async function loadFeaturedProjects() {
   const cards = projects.map((project) => {
     const card = element("article", "featured-card");
     card.setAttribute("role", "listitem");
+    const arxiv = ARXIV_ABS.exec(project.links[0].url);
+    if (arxiv) card.dataset.arxiv = arxiv[1];
     const inner = element("div", "featured-inner");
     inner.append(element("p", "featured-meta", project.category));
     const title = element("h3", "featured-title");
@@ -43,6 +48,35 @@ async function loadFeaturedProjects() {
     return card;
   });
   document.getElementById("featured-projects").replaceChildren(...cards);
+}
+
+function plural(n, word) {
+  return n.toLocaleString("en-GB") + " " + word + (n === 1 ? "" : "s");
+}
+
+// Adds "262 reads in the last 90 days \u00b7 3 citations" under a paper card's
+// subtitle. Optional: if the server is unreachable the cards stay as they are.
+async function addPaperStats() {
+  const cards = document.querySelectorAll("#featured-projects [data-arxiv]");
+  if (!cards.length) return;
+  const response = await fetch(PAPER_STATS_URL, { signal: AbortSignal.timeout(6000) });
+  if (!response.ok) return;
+  const data = await response.json();
+  const byId = new Map((data.papers || []).map((paper) => [paper.arxiv_id, paper]));
+  cards.forEach((card) => {
+    const paper = byId.get(card.dataset.arxiv);
+    if (!paper) return;
+    const parts = [];
+    if (Number.isFinite(paper.reads_90d)) parts.push(plural(paper.reads_90d, "read") + " in the last " + (data.reads_window_days || 90) + " days");
+    if (Number.isFinite(paper.citations)) parts.push(plural(paper.citations, "citation"));
+    if (!parts.length) return;
+    const line = element("p", "paper-stats", parts.join(" \u00b7 "));
+    const asOf = paper.reads_as_of ? new Date(paper.reads_as_of) : null;
+    line.title = "Reads: SciX/ADS rolling 90-day count" +
+      (asOf && !Number.isNaN(asOf.valueOf()) ? ", updated " + asOf.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "") +
+      ". Citations: distinct citing papers.";
+    card.querySelector(".featured-subtitle")?.after(line);
+  });
 }
 
 async function loadRecentCode() {
@@ -92,4 +126,5 @@ async function loadCurrentWork() {
 
 document.getElementById("year").textContent = String(new Date().getFullYear());
 // Each section has useful static links if a network request is unavailable.
-await Promise.allSettled([loadFeaturedProjects(), loadRecentCode(), loadCurrentWork()]);
+const featured = loadFeaturedProjects();
+await Promise.allSettled([featured, featured.then(addPaperStats), loadRecentCode(), loadCurrentWork()]);
